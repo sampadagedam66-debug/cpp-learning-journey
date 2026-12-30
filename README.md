@@ -2,7 +2,7 @@
 
 ## Why I made this repo
 
-- To practice by writing code every day instead of only watching tutorials
+- To practice by writing code every day 
 - To keep all my programs in one place
 - To stay consistent and track my progress
 - To get better, one small program at a time
